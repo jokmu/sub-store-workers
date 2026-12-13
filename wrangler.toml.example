@@ -7,7 +7,7 @@ compatibility_flags = ["nodejs_compat"]
 # For production: run `wrangler kv namespace create SUB_STORE_DATA` and fill in the id
 [[kv_namespaces]]
 binding = "SUB_STORE_DATA"
-id = "34b087004f2441d3b2605c8cbce4bdfa"
+id = "30c485ed8c704204a6cc96cae8f827e7"
 
 # 定时同步（每天 23:55 执行）
 [triggers]
